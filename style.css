@@ -1,0 +1,38 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+.hamburger{
+  height: 2.5rem;
+  width: 2.5rem;
+  /* background-color: aqua; */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.top-bar, .middle-bar, .bottom-bar{
+  height: 3px;
+  background-color: black;
+  margin: 3px 0;
+  transform-origin: left;
+  transition: all 0.5s ease-in-out;
+
+}
+.hamburger.active .top-bar{
+  transform: rotate(45deg);
+  
+}
+.hamburger.active .middle-bar{
+  transform: translateX(1rem);
+  opacity: 0;
+}
+.hamburger.active .bottom-bar{
+  transform: rotate(-45deg);
+}
